@@ -115,11 +115,11 @@ INFOS DIVERSES MJ
 -----------------------------------------------------
 Maître de jeu, vous avez des macros spécifiques disponibles pour vous aider dans vos parties, les macros se trouvent dans Macros/ PN-Macros Aide MJ : 
 
-- Ajout XP Compétences Auto : Permet en un seul clic d'attribuer les points d'expérience de compétences en fin de partie et de décocher automatiquement les cases des compétences qui ont vu leur expérience active.
-- Butin Abordage : Vous permet de déterminer selon le type de navire et son remplissage théorique, différents butins qui se trouveraient dans ses cales. 
-- Combats de Groupe : Vous permet de faire différents tests inhérents à un groupe type de PNJ ou personnalisé, que vos joueurs peuvent rencontrer (cf Tableau AFAS p133.)
-- Générateur Nom PNJ : Vous donnera un nom et prénom de PNJ aléatoire dans le chat (uniquement visible par les MJ)
-- Grenade : Crée un cercle de zone d'effet des grenades, déplaçable sur votre scène. Utile pour déterminer quels PNJ/PJ sont touchés dans la zone d'impact.
+- **Ajout XP Compétences Auto :** Permet en un seul clic d'attribuer les points d'expérience de compétences en fin de partie et de décocher automatiquement les cases des compétences qui ont vu leur expérience active.
+- **Butin Abordage :** Vous permet de déterminer selon le type de navire et son remplissage théorique, différents butins qui se trouveraient dans ses cales. 
+- **Combats de Groupe :** Vous permet de faire différents tests inhérents à un groupe type de PNJ ou personnalisé, que vos joueurs peuvent rencontrer (cf Tableau AFAS p133.)
+- **Générateur Nom PNJ :** Vous donnera un nom et prénom de PNJ aléatoire dans le chat (uniquement visible par les MJ)
+- **Grenade :** Crée un cercle de zone d'effet des grenades, déplaçable sur votre scène. Utile pour déterminer quels PNJ/PJ sont touchés dans la zone d'impact.
 
 
 Depuis la fenêtre des macros (à gauche de la barre de raccourci) vous pouvez glisser-déposer la macro vers votre barre de raccourci pour l'utiliser.
@@ -139,7 +139,7 @@ Je souhaite remercier :
 - Amatheus/Mickaël, pour ses idées, son aide, son soutien, son approche et son aide graphique sur le projet. Son site internet : https://amatheus.fr/
 - Lucky/SoLeKalt, pour ses conseils, pour son amour du JDR et sa façon singulière de toujours vouloir me pousser à "le faire", même si ça prend une semaine de plus de taf.
 - Aux autres copains et copines (qui se reconnaîtront), et qui supportent mon amour pour la piraterie et mes "Hey mais tu savais pourquoi certains pirates portent le cache-œil ?! Alors écoute bien..." à trois heures du mat'
-- Merci à Ludovic de Ludic-RPG pour son travail sur le site https://pavillon-noir.ludicrpg.com/ et son autorisation de pouvoir utiliser des éléments pour le module ! Vous pouvez retrouver leur blog sur différents JDR et pas mal d'aides de jeu (Cops <3) et bien d'autres sur leur site ! <a href="https://ludicrpg.com/"><img src="https://ludicrpg.com/assets/ludic-rpg-logo-header.webp" border="0"></a>. Merci Ludovic !
+- Merci à Ludovic de Ludic-RPG pour son travail sur le site https://pavillon-noir.ludicrpg.com/ et son autorisation de pouvoir utiliser des éléments pour le module ! Vous pouvez retrouver leur blog sur différents JDR et pas mal d'aides de jeu (Cops <3) et bien d'autres sur leur site ! <a href="https://ludicrpg.com/"><img src="https://ludicrpg.com/assets/ludic-rpg-logo-header.webp" width="15" border="0"></a>. 
 
 Et merci à vous, d'avoir été jusqu'ici et peut-être fait rêver d'autres personnes dans vos parties, sur cet univers fantastique qu'est le JDR, la piraterie, et la camaraderie.
 
