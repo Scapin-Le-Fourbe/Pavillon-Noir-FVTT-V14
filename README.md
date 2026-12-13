@@ -198,17 +198,18 @@ CONCLUSION ET REMERCIEMENTS
 -----------------------------------------------------
 Je souhaite remercier : 
 
-- Renaud Maroy, créateur du JDR Pavillon Noir, qui nous a honorés d'un travail dantesque et documenté aux limites de l’encyclopédie sur la Marine et le monde de la piraterie. 
-- Black Book Editions (BBE) pour l'édition de ce jeu et le travail fabuleux qui a été fait sur les différents livres (si vous avez une édition complète physique pour moi, je suis preneur :D)
-- LinkedFluuuush pour la création de son module CSB, sans qui le portage de multiples JDR n'existerait pas.
-- Le Discord FR de Foundry VTT, spécialement le channel CSB, et à tous ceux qui partagent leur expertise pour aider les débutants à se lancer dans la création et la passion pour le JDR.
-- Le Discord FR de Pavillon Noir pour leurs conseils et leur soutien.
-- Amatheus/Mickaël, pour ses idées, son aide, son soutien, son approche et son aide graphique sur le projet. Son site internet : https://amatheus.fr/
-- Lucky/SoLeKalt, pour ses conseils, pour son amour du JDR et sa façon singulière de toujours vouloir me pousser à "le faire", même si ça prend une semaine de plus de taf.
-- Aux autres copains et copines (qui se reconnaîtront), et qui supportent mon amour pour la piraterie et mes "Hey mais tu savais pourquoi certains pirates portent le cache-œil ?! Alors écoute bien..." à trois heures du mat'
-- Merci à Ludovic de Ludic-RPG pour son travail sur le site https://pavillon-noir.ludicrpg.com/ et son autorisation de pouvoir utiliser des éléments pour le module ! Vous pouvez retrouver leur blog sur différents JDR et pas mal d'aides de jeu (Cops <3) et bien d'autres sur leur site ! <a href="https://ludicrpg.com/"><img src="https://ludicrpg.com/assets/ludic-rpg-logo-header.webp" width="15" border="0"></a>. 
+- **Renaud Maroy**, créateur du JDR *Pavillon Noir*, qui nous a honorés d'un travail dantesque et documenté aux limites de l’encyclopédie sur la Marine et le monde de la piraterie. 
+- **Black Book Éditions (BBE)** pour l'édition de ce jeu et le travail fabuleux réalisé sur les différents ouvrages *(si vous avez une édition complète physique pour moi, je suis preneur :D)*.
+- **LinkedFluuuush** pour la création de son module *Custom System Builder (CSB)*, sans qui le portage de multiples JDR n'existerait pas.
+- **Le Discord FR de Foundry VTT** (spécialement le salon CSB), et tous ceux qui partagent leur expertise pour aider les débutants à se lancer dans la création.
+- **Le Discord FR de Pavillon Noir** pour leurs conseils et leur soutien.
+- **Amatheus / Mickaël**, pour ses idées, son aide, son soutien et son apport graphique sur le projet — [découvrir son studio](https://amatheus.fr/).
+- **Lucky / SoLeKalt**, pour ses conseils, son amour du JDR et sa façon singulière de toujours vouloir me pousser à « le faire », même si ça prend une semaine de plus de taf.
+- **Les autres copains et copines** *(qui se reconnaîtront)*, qui supportent ma passion pour la piraterie et mes *« Hey, mais tu savais pourquoi certains pirates portent le cache-œil ?! Alors écoute bien... »* à trois heures du matin.
+- **Ludovic de Ludic-RPG**, pour son travail sur [Le Comptoir de Pavillon Noir](https://pavillon-noir.ludicrpg.com/) et son autorisation d'utiliser des éléments pour le module ! Vous pouvez retrouver son blog, des aides de jeu (*C.O.P.S.* ❤️, *Alien*...) et d'autres créations sur [Ludic-RPG](https://ludicrpg.com/) <a href="https://ludicrpg.com/" target="_blank"><img src="https://ludicrpg.com/assets/ludic-rpg-logo-header.webp" width="22" alt="Logo Ludic RPG"/></a>.
 
-Et merci à vous, d'avoir été jusqu'ici et peut-être fait rêver d'autres personnes dans vos parties, sur cet univers fantastique qu'est le JDR, la piraterie, et la camaraderie.
+Et merci à **vous**, d'avoir été jusqu'ici et de faire rêver d'autres personnes dans vos parties, autour de cet univers fantastique qu'est le JDR, la piraterie et la camaraderie.
+
 
 `Macros du module généré via vibe-coding avec Claude IA`
 
