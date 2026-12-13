@@ -22,22 +22,22 @@ SOMMAIRE
 -----------------------------------------------------
 INTRODUCTION
 -----------------------------------------------------
+`Module créé sous : Foundry VTT 14.369 / Custom System Builder 6.1.2`
+
 Modules pré-requis pour l'installation du module PN 2ed :
 
-- **Custom System Builder** (https://foundryvtt.com/packages/custom-system-builder)
-- **Dice So Nice!** (https://foundryvtt.com/packages/dice-so-nice)
+| Nom du module | Description | Lien |
+| --- | --- | --- |
+| **Custom System Builder** | Obligatoire, base du module | [Lien direct](https://foundryvtt.com/packages/custom-system-builder) |
+| **Dice So Nice!** | Obligatoire pour le visuel des dés | [Lien direct](https://foundryvtt.com/packages/dice-so-nice) |
 
 Conseillés : 
-- **Smart Target** (https://github.com/theripper93/Smart-Target)
-  
-*Vous permettra d'avoir un ciblage permanent sur un token et facilité la gestion des combats, lancés de dés contre une cible, etc..*
+
+- **Smart Target** (https://github.com/theripper93/Smart-Target)<br>*Vous permettra d'avoir un ciblage permanent sur un token et facilité la gestion des combats, lancés de dés contre une cible, etc..*
+
+- **Card Hands List** (https://foundryvtt.com/packages/card-hands-list)<br>*Pour ceux utilisant les cartes d'escrime, un module intéressant pour leur gestion, joueur par joueur*
 
 
-Pour ceux utilisant les cartes d'escrime, un module intéressant pour leur gestion : 
-- **Card Hands List** (https://foundryvtt.com/packages/card-hands-list)
-
-Créé sous : 
-Foundry VTT 14.369 / Custom System Builder 6.1.2
 
 -----------------------------------------------------
 ETAPES INSTALLATION MODULE SUR FOUNDRY
