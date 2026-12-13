@@ -22,13 +22,19 @@ SOMMAIRE
 -----------------------------------------------------
 INTRODUCTION
 -----------------------------------------------------
-Modules pré-requis et conseillés pour l'installation du module PN 2ed : 
+Modules pré-requis pour l'installation du module PN 2ed :
 
-- Custom System Builder (https://foundryvtt.com/packages/custom-system-builder)
-- Dice So Nice! (https://foundryvtt.com/packages/dice-so-nice)
+- **Custom System Builder** (https://foundryvtt.com/packages/custom-system-builder)
+- **Dice So Nice!** (https://foundryvtt.com/packages/dice-so-nice)
+
+Conseillés : 
+- **Smart Target** (https://github.com/theripper93/Smart-Target)
+  
+*Vous permettra d'avoir un ciblage permanent sur un token et facilité la gestion des combats, lancés de dés contre une cible, etc..*
+
 
 Pour ceux utilisant les cartes d'escrime, un module intéressant pour leur gestion : 
-- Card Hands List (https://foundryvtt.com/packages/card-hands-list)
+- **Card Hands List** (https://foundryvtt.com/packages/card-hands-list)
 
 Créé sous : 
 Foundry VTT 14.369 / Custom System Builder 6.1.2
@@ -52,18 +58,30 @@ MISE EN PLACE DU MODULE DANS VOTRE MONDE
 
 1) Vous devriez avoir lors du premier lancement de votre monde, un message chat qui vous invite à installer les compendiums pour le module. Cliquez, c'est installé.
 
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/1580955903694340126/1581642182807527545/image.png?ex=6b1fda91&is=6b1e8911&hm=ad39f1efb1305728e27a4d466496bd37f43c91aa17170586734af3dc9fd8c889&format=webp&quality=lossless" alt="Image" width="250">
+</p>
+
 
 -----------------------------------------------------
 CREER UNE FICHE PERSONNAGE / PNJ / NAVIRE
 -----------------------------------------------------
 1) Depuis l'onglet Actors/Acteur, créez un Acteur, puis sélectionnez le type d'acteur (Fiche Joueur/Fiche Navire/Fiche PNJ) à créer, et rafraîchissez la fiche.
 
-La taille des images pour les avatars sur la fiche Personnage/PNJ : 140x140px
-La taille des images pour les avatars sur la fiche Navire : 250x140px
+- La taille des images pour les avatars sur la fiche Personnage/PNJ : **140x140px**
+- La taille des images pour les avatars sur la fiche Navire : **250x140px**
 
-<a href="https://ibb.co/BHCDR1D2"><img src="https://i.ibb.co/HLHvQJvT/Screenshot-23.png" border="0"></a>
+<p align="center">
+  <a href="https://ibb.co/BHCDR1D2">
+    <img src="https://i.ibb.co/HLHvQJvT/Screenshot-23.png" border="0" width="250">
+  </a>
+</p>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/bRCBsSRr/Screenshot-11.png" alt="Screenshot-11" border="0"></a>
+<p align="center">
+  <a href="https://ibb.co/bRCBsSRr">
+    <img src="https://i.ibb.co/bRCBsSRr/Screenshot-11.png" border="0" width="250">
+  </a>
+</p>
 
 PS 1 : Une fois la/les fiches créées, je vous conseille d'actualiser avec F5, pour que tout se mette bien en place. (ex : la bonne limitation de la taille de la fenêtre de la fiche perso)
 
@@ -74,7 +92,12 @@ ITEMS ARMES
 -----------------------------------------------------
 Si vous souhaitez doter un de vos personnages d'une arme, vous pouvez la glisser-déposer depuis l'onglet Items vers la fiche de personnage dans l'onglet combat.
 
-<a href="https://ibb.co/qYrv3K3M"><img src="https://i.ibb.co/QvK43L3F/Screenshot-25.png" border="0"></a>
+<p align="center">
+  <a href="https://ibb.co/qYrv3K3M">
+    <img src="https://i.ibb.co/QvK43L3F/Screenshot-25.png" border="0" width="700">
+  </a>
+</p>
+
 
 -----------------------------------------------------
 MODIFIER L'INITIATIVE DANS CSB
