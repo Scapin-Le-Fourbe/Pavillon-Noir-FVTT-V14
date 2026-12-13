@@ -22,7 +22,7 @@ SOMMAIRE
 -----------------------------------------------------
 INTRODUCTION
 -----------------------------------------------------
-`Module créé sous : Foundry VTT 14.369 / Custom System Builder 6.1.2`
+`Module créé sous : Foundry VTT 14.369 / Custom System Builder 6.1.2 `
 
 **Système pré-requis pour l'installation du module PN 2ed :**
 
@@ -173,5 +173,7 @@ Je souhaite remercier :
 - Merci à Ludovic de Ludic-RPG pour son travail sur le site https://pavillon-noir.ludicrpg.com/ et son autorisation de pouvoir utiliser des éléments pour le module ! Vous pouvez retrouver leur blog sur différents JDR et pas mal d'aides de jeu (Cops <3) et bien d'autres sur leur site ! <a href="https://ludicrpg.com/"><img src="https://ludicrpg.com/assets/ludic-rpg-logo-header.webp" width="15" border="0"></a>. 
 
 Et merci à vous, d'avoir été jusqu'ici et peut-être fait rêver d'autres personnes dans vos parties, sur cet univers fantastique qu'est le JDR, la piraterie, et la camaraderie.
+
+`Macros du module généré via vibe-coding avec Claude IA`
 
 Si vous voulez m'offrir un café, supporter mon taf bénévole sur le module, c'est par ici que ça se passe ;) Merci à tous ! https://ko-fi.com/scapin
