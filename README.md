@@ -48,13 +48,15 @@ INTRODUCTION
 -----------------------------------------------------
 ETAPES INSTALLATION MODULE SUR FOUNDRY
 -----------------------------------------------------
-1) Télécharger le module "pavillon-noir-2ed" sur foundry via le lien direct *(Addon-On Modules, copier-coller ce clien dans Manifest URL en bas)* :<br> https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/releases/latest/download/module.json
+1) Installez le système pré-requis CSB et le module Dice So Nice (et les optionnels si vous le désirez)
 
-2) Installez la police d'écriture AquilineTwo, qui se trouve ici : pavillon-noir-2ed\PavillonNoir\font
+2) Installez le module "pavillon-noir-2ed" sur Foundry VTT via le lien direct *(Addon-On Modules > coller le lien ci-dessous dans Manifest URL > Install)* :<br> https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/releases/latest/download/module.json
 
-3) Créez un monde sous le système "Custom System Builder"
+3) Installez la police d'écriture AquilineTwo, qui se trouve ici : pavillon-noir-2ed\PavillonNoir\font
 
-4) Activez le module "pavillon-noir-2ed" dans votre monde.
+4) Créez un monde sous le système "Custom System Builder"
+
+5) Activez le module "pavillon-noir-2ed" dans votre monde.
 
 <a href="https://ibb.co/b5jsB9Wz"><img src="https://i.ibb.co/9HmbT58s/Screenshot-17.png" alt="Screenshot-17" border="0"></a>
 
