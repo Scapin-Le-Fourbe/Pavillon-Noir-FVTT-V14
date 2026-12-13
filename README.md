@@ -11,14 +11,18 @@ Voici les étapes à réaliser pour installer le module Pavillon Noir 2ᵉ édit
 -----------------------------------------------------
 SOMMAIRE
 -----------------------------------------------------
-- <a href="https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/blob/main/README.md#introduction">Introduction et pré-requis</a>
-- <a href="https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/blob/main/README.md#etapes-installation-module-sur-foundry">Installation</a>
-- <a href="https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/blob/main/README.md#mise-en-place-du-module-dans-votre-monde">Mise en place du module</a>
-- <a href="https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/blob/main/README.md#creer-une-fiche-personnage--pnj--navire">Créer une fiche personnage</a>
-- <a href="https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/blob/main/README.md#items-armes">Les armes</a>
-- <a href="https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/blob/main/README.md#modifier-linitiative-dans-csb">Modifier l'initiative</a>
-- <a href="https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/blob/main/README.md#screenshots">Screenshots du module</a>
-- <a href="https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/blob/main/README.md#conclusion-et-remerciements">Conclusion et remerciements</a>
+## SOMMAIRE
+
+- [Introduction et pré-requis](#introduction)
+- [Installation](#etapes-installation-module-sur-foundry)
+- [Mise en place du module](#mise-en-place-du-module-dans-votre-monde)
+- [Créer une fiche personnage / PNJ / Navire](#creer-une-fiche-personnage--pnj--navire)
+- [Les armes](#items-armes)
+- [Modifier l'initiative](#modifier-linitiative-dans-csb)
+- [Screenshots du module](#screenshots)
+- [Infos diverses MJ](#infos-diverses-mj)
+- [Conclusion et remerciements](#conclusion-et-remerciements)
+
 
 -----------------------------------------------------
 INTRODUCTION
