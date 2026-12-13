@@ -11,7 +11,6 @@ Voici les étapes à réaliser pour installer le module Pavillon Noir 2ᵉ édit
 -----------------------------------------------------
 SOMMAIRE
 -----------------------------------------------------
-## SOMMAIRE
 
 - [Introduction et pré-requis](#introduction)
 - [Installation](#etapes-installation-module-sur-foundry)
