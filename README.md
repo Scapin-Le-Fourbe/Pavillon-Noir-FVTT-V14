@@ -36,12 +36,13 @@ INTRODUCTION
 | --- | --- | --- |
 | **Dice So Nice!** | Obligatoire pour le visuel des dés | [Lien direct](https://foundryvtt.com/packages/dice-so-nice) |
 
-Conseillés : 
+**Conseillés :** 
 
-- **Smart Target** (https://github.com/theripper93/Smart-Target)<br>*Vous permettra d'avoir un ciblage permanent sur un token et facilité la gestion des combats, lancés de dés contre une cible, etc..*
+- **Smart Target** (https://foundryvtt.com/packages/smarttarget)<br>*Vous permettra d'avoir un ciblage permanent sur un token et facilité la gestion des combats, lancés de dés contre une cible, etc..*
 
 - **Card Hands List** (https://foundryvtt.com/packages/card-hands-list)<br>*Pour ceux utilisant les cartes d'escrime, un module intéressant pour leur gestion, joueur par joueur*
 
+- **UI Scaler** (https://foundryvtt.com/packages/uiscaler)<br>*Redimensionner la taille des fiches de personnage, UI pour s'adapter à la résolution de votre écran*
 
 
 -----------------------------------------------------
