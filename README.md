@@ -24,11 +24,16 @@ INTRODUCTION
 -----------------------------------------------------
 `Module créé sous : Foundry VTT 14.369 / Custom System Builder 6.1.2`
 
-Modules pré-requis pour l'installation du module PN 2ed :
+**Système pré-requis pour l'installation du module PN 2ed :**
+
+| Nom du Système | Description | Lien |
+| --- | --- | --- |
+| **Custom System Builder** | Système Obligatoire pour le fonctionnement | [Lien direct](https://foundryvtt.com/packages/custom-system-builder) |
+
+**Modules :**
 
 | Nom du module | Description | Lien |
 | --- | --- | --- |
-| **Custom System Builder** | Obligatoire, base du module | [Lien direct](https://foundryvtt.com/packages/custom-system-builder) |
 | **Dice So Nice!** | Obligatoire pour le visuel des dés | [Lien direct](https://foundryvtt.com/packages/dice-so-nice) |
 
 Conseillés : 
@@ -42,7 +47,7 @@ Conseillés :
 -----------------------------------------------------
 ETAPES INSTALLATION MODULE SUR FOUNDRY
 -----------------------------------------------------
-1) Télécharger/Dézipper le module "pavillon-noir-2ed"
+1) Télécharger le module "pavillon-noir-2ed" sur foundry via le lien direct *(Addon-On Modules, copier-coller ce clien dans Manifest URL en bas)* :<br> https://github.com/Scapin-Le-Fourbe/Pavillon-Noir-FVTT-V14/releases/latest/download/module.json
 
 2) Installez la police d'écriture AquilineTwo, qui se trouve ici : pavillon-noir-2ed\PavillonNoir\font
 
