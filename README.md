@@ -144,7 +144,9 @@ score_adaptabilite + [1d20]
 L’initiative est donc calculée selon le score d’adaptabilité du personnage + 1D20.
 Cela permet d’avoir un ordre d’action toujours différent, rend les combats plus incertains et force les joueurs à appréhender chaque rencontre différemment.
 
-## SCREENSHOTS
+-----------------------------------------------------
+SCREENSHOTS
+-----------------------------------------------------
 
 <div align="center">
 
@@ -152,25 +154,25 @@ Cela permet d’avoir un ordre d’action toujours différent, rend les combats 
 
 | | | | | | |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <a href="./docs/screenshots/Screenshot_1.png" target="_blank"><img src="./docs/screenshots/Screenshot_1.png" width="130"/></a> | <a href="./docs/screenshots/Screenshot_2.png" target="_blank"><img src="./docs/screenshots/Screenshot_2.png" width="130"/></a> | <a href="./docs/screenshots/Screenshot_3.png" target="_blank"><img src="./docs/screenshots/Screenshot_3.png" width="130"/></a> | <a href="./docs/screenshots/Screenshot_4.png" target="_blank"><img src="./docs/screenshots/Screenshot_4.png" width="130"/></a> | <a href="./docs/screenshots/Screenshot_5.png" target="_blank"><img src="./docs/screenshots/Screenshot_5.png" width="130"/></a> | <a href="./docs/screenshots/Screenshot_6.png" target="_blank"><img src="./docs/screenshots/Screenshot_6.png" width="130"/></a> |
+| <a href="./docs/screenshots/Screenshot_1.webp" target="_blank"><img src="./docs/screenshots/Screenshot_1.webp" width="130"/></a> | <a href="./docs/screenshots/Screenshot_2.webp" target="_blank"><img src="./docs/screenshots/Screenshot_2.webp" width="130"/></a> | <a href="./docs/screenshots/Screenshot_3.webp" target="_blank"><img src="./docs/screenshots/Screenshot_3.webp" width="130"/></a> | <a href="./docs/screenshots/Screenshot_4.webp" target="_blank"><img src="./docs/screenshots/Screenshot_4.webp" width="130"/></a> | <a href="./docs/screenshots/Screenshot_5.webp" target="_blank"><img src="./docs/screenshots/Screenshot_5.webp" width="130"/></a> | <a href="./docs/screenshots/Screenshot_6.webp" target="_blank"><img src="./docs/screenshots/Screenshot_6.webp" width="130"/></a> |
 
 ### Fiche Navire
 
 | | | |
 |:---:|:---:|:---:|
-| <a href="./docs/screenshots/Screenshot_7.png" target="_blank"><img src="./docs/screenshots/Screenshot_7.png" width="200"/></a> | <a href="./docs/screenshots/Screenshot_8.png" target="_blank"><img src="./docs/screenshots/Screenshot_8.png" width="200"/></a> | <a href="./docs/screenshots/Screenshot_9.png" target="_blank"><img src="./docs/screenshots/Screenshot_9.png" width="200"/></a> |
+| <a href="./docs/screenshots/Screenshot_7.webp" target="_blank"><img src="./docs/screenshots/Screenshot_7.webp" width="200"/></a> | <a href="./docs/screenshots/Screenshot_8.webp" target="_blank"><img src="./docs/screenshots/Screenshot_8.webp" width="200"/></a> | <a href="./docs/screenshots/Screenshot_9.webp" target="_blank"><img src="./docs/screenshots/Screenshot_9.webp" width="200"/></a> |
 
 ### Quelques Items
 
 | | | |
 |:---:|:---:|:---:|
-| <a href="./docs/screenshots/Screenshot_10.png" target="_blank"><img src="./docs/screenshots/Screenshot_10.png" width="200"/></a> | <a href="./docs/screenshots/Screenshot_11.png" target="_blank"><img src="./docs/screenshots/Screenshot_11.png" width="200"/></a> | <a href="./docs/screenshots/Screenshot_12.png" target="_blank"><img src="./docs/screenshots/Screenshot_12.png" width="200"/></a> |
+| <a href="./docs/screenshots/Screenshot_10.webp" target="_blank"><img src="./docs/screenshots/Screenshot_10.webp" width="200"/></a> | <a href="./docs/screenshots/Screenshot_11.webp" target="_blank"><img src="./docs/screenshots/Screenshot_11.webp" width="200"/></a> | <a href="./docs/screenshots/Screenshot_12.webp" target="_blank"><img src="./docs/screenshots/Screenshot_12.webp" width="200"/></a> |
 
 ### Exemple Résultats des lancers dans le chat
 
 | | | |
 |:---:|:---:|:---:|
-| <a href="./docs/screenshots/Screenshot_13.png" target="_blank"><img src="./docs/screenshots/Screenshot_13.png" width="200"/></a> | <a href="./docs/screenshots/Screenshot_14.png" target="_blank"><img src="./docs/screenshots/Screenshot_14.png" width="200"/></a> | <a href="./docs/screenshots/Screenshot_15.png" target="_blank"><img src="./docs/screenshots/Screenshot_15.png" width="200"/></a> |
+| <a href="./docs/screenshots/Screenshot_13.webp" target="_blank"><img src="./docs/screenshots/Screenshot_13.webp" width="200"/></a> | <a href="./docs/screenshots/Screenshot_14.webp" target="_blank"><img src="./docs/screenshots/Screenshot_14.webp" width="200"/></a> | <a href="./docs/screenshots/Screenshot_15.webp" target="_blank"><img src="./docs/screenshots/Screenshot_15.webp" width="200"/></a> |
 
 </div>
 
